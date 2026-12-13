@@ -3,14 +3,6 @@
   "samples": {
     "0x60ac25da2ada3be14a2a8c04e45b072bed965966": [
       {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 516838.73065656144,
-        "skewPct": 95.07551707354509,
-        "skewBase": "CELO",
-        "internalUsd": 519166.76
-      },
-      {
         "day": "2026-12-06",
         "source": "poolwide",
         "tvlUsd": 513497.6879822082,
@@ -65,17 +57,17 @@
         "skewPct": 95.14948909363443,
         "skewBase": "CELO",
         "internalUsd": 458767.41
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 462360.3737718686,
+        "skewPct": 95.14948962330106,
+        "skewBase": "CELO",
+        "internalUsd": 463976.13
       }
     ],
     "0x5dc631ad6c26bea1a59fbf2c2680cf3df43d249f": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 643622.4297513461,
-        "skewPct": 94.05367636581309,
-        "skewBase": "USD₮",
-        "internalUsd": 626698.73
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -131,17 +123,17 @@
         "skewPct": 87.20410563731467,
         "skewBase": "USD₮",
         "internalUsd": 627324.07
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 643998.5556869974,
+        "skewPct": 76.188613531779,
+        "skewBase": "USD₮",
+        "internalUsd": 627551.21
       }
     ],
     "0xf55791afbb35ad42984f18d6fe3e1ff73d81900c": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 136998.87717763582,
-        "skewPct": 19.292403868521426,
-        "skewBase": "USD₮",
-        "internalUsd": 147321.19
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -197,17 +189,17 @@
         "skewPct": 20.92290328741661,
         "skewBase": "USD₮",
         "internalUsd": 137686.43
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 140939.30687909637,
+        "skewPct": 21.36051688738534,
+        "skewBase": "USD₮",
+        "internalUsd": 138393.87
       }
     ],
     "0x57332c214e647063bb4c5a73e5a8b7bba79be1e4": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 163301.52706362662,
-        "skewPct": 21.005983807246615,
-        "skewBase": "USD₮",
-        "internalUsd": 141698.46
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -263,17 +255,17 @@
         "skewPct": 16.623350114284293,
         "skewBase": "USD₮",
         "internalUsd": 129038.55
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 137944.67536004947,
+        "skewPct": 17.693575208362123,
+        "skewBase": "USD₮",
+        "internalUsd": 130500.03
       }
     ],
     "0x6cde5f5a192fbf3fd84df983aa6dc30dbd9f8fac": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 140516.48923417742,
-        "skewPct": 76.99078623089989,
-        "skewBase": "CELO",
-        "internalUsd": 138718.24
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -329,17 +321,17 @@
         "skewPct": 72.43318339015559,
         "skewBase": "CELO",
         "internalUsd": 126575.21
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 146700.10236553743,
+        "skewPct": 73.46827250685281,
+        "skewBase": "CELO",
+        "internalUsd": 127740.62
       }
     ],
     "0x6519d56eb0a69fc0338657784c783b169b8f7d32": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 174386.52627119602,
-        "skewPct": 23.63465204381718,
-        "skewBase": "USD₮",
-        "internalUsd": 162748.95
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -395,17 +387,17 @@
         "skewPct": 21.98943985910963,
         "skewBase": "USD₮",
         "internalUsd": 153543.98
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 165549.36815086176,
+        "skewPct": 24.065490196417816,
+        "skewBase": "USD₮",
+        "internalUsd": 153516.03
       }
     ],
     "0x1a810e0b6c2dd5629afa2f0c898b9512c6f78846": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 201443.48782265285,
-        "skewPct": 49.02550072394343,
-        "skewBase": "USD₮",
-        "internalUsd": 130390.3
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -461,6 +453,14 @@
         "skewPct": 60.13613280653036,
         "skewBase": "USD₮",
         "internalUsd": 130450.79
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 200378.29501327092,
+        "skewPct": 46.014478839004106,
+        "skewBase": "USD₮",
+        "internalUsd": 130495.69
       }
     ],
     "0x5d8ef8b839be522b9e3d60a51edb5837cd0b2391": [
@@ -499,14 +499,6 @@
       }
     ],
     "0xb1ea2e17c8abcfa5ba111c92a9a1ad8c5728153f": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 105141.22414215776,
-        "skewPct": 6.861750130638441,
-        "skewBase": "USD₮",
-        "internalUsd": 103318.59
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -562,17 +554,17 @@
         "skewPct": 23.25872341123802,
         "skewBase": "USD₮",
         "internalUsd": 104726.63
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 105797.93341287685,
+        "skewPct": 23.25872341123802,
+        "skewBase": "USD₮",
+        "internalUsd": 104734.54
       }
     ],
     "0x070d575a713eaf5025462d0865fb0dac4b14bc38": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 144201.8112324203,
-        "skewPct": 73.20819001517977,
-        "skewBase": "USD₮",
-        "internalUsd": 104771.38
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -628,17 +620,17 @@
         "skewPct": 65.74827307636467,
         "skewBase": "USD₮",
         "internalUsd": 104879.4
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 144045.05003056698,
+        "skewPct": 66.25538224964079,
+        "skewBase": "USD₮",
+        "internalUsd": 104911.2
       }
     ],
     "0x59abe068150be95582479a405f2734cb533f9354": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 100439.77913337683,
-        "skewPct": 88.24247092936858,
-        "skewBase": "USD₮",
-        "internalUsd": 88134.93
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -694,17 +686,17 @@
         "skewPct": 88.24247092936857,
         "skewBase": "USD₮",
         "internalUsd": 88227.73
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 100491.84091218028,
+        "skewPct": 88.24247092936857,
+        "skewBase": "USD₮",
+        "internalUsd": 88256.68
       }
     ],
     "0x1c8dafd358d308b880f71edb5170b010b106ca60": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 45767.214903900946,
-        "skewPct": 0.1294126059009549,
-        "skewBase": "USDm",
-        "internalUsd": 45671.18
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -760,17 +752,17 @@
         "skewPct": 0.15123864857018954,
         "skewBase": "USDm",
         "internalUsd": 45582.51
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 45757.88238330712,
+        "skewPct": 0.12952372049372907,
+        "skewBase": "USDm",
+        "internalUsd": 45657.28
       }
     ],
     "0x87dec9a2589d9e6511df84c193561b3a16cf6238": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 42013.786170457955,
-        "skewPct": 52.34265980877749,
-        "skewBase": "PHPm",
-        "internalUsd": 34815.83
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -826,17 +818,17 @@
         "skewPct": 52.33639402787394,
         "skewBase": "PHPm",
         "internalUsd": 34805.99
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 41998.173598313704,
+        "skewPct": 52.33567483952789,
+        "skewBase": "PHPm",
+        "internalUsd": 34798.95
       }
     ],
     "0x01c3cf91cdf7b34181c7ec8566c0236951fea40f": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 27629.860263564082,
-        "skewPct": 0.06296740381732983,
-        "skewBase": "USD₮",
-        "internalUsd": 25834.21
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -892,17 +884,17 @@
         "skewPct": 0.06296740381732983,
         "skewBase": "USD₮",
         "internalUsd": 25372.59
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 27644.181876831488,
+        "skewPct": 0.06296740381732985,
+        "skewBase": "USD₮",
+        "internalUsd": 25328.08
       }
     ],
     "0x61ef8708fc240dc7f9f2c0d81c3124df2fd8829f": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 11442.511565923644,
-        "skewPct": 95.14782495647962,
-        "skewBase": "KESm",
-        "internalUsd": 1016.46
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -958,17 +950,17 @@
         "skewPct": 94.87386903959832,
         "skewBase": "KESm",
         "internalUsd": 1016.76
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 11397.977827353918,
+        "skewPct": 95.16337567448188,
+        "skewBase": "KESm",
+        "internalUsd": 1017.94
       }
     ],
     "0xb135ebde27d366b0d62e579bae4118cb991b820e": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 0.8667622773655517,
-        "skewPct": 50.112281980305,
-        "skewBase": "CELO",
-        "internalUsd": 0
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -1024,17 +1016,17 @@
         "skewPct": 47.113166330056046,
         "skewBase": "CELO",
         "internalUsd": 0
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 0.8054953916192023,
+        "skewPct": 47.113166330056046,
+        "skewBase": "CELO",
+        "internalUsd": 0
       }
     ],
     "0x1e2f87e1f8056fcd39695aaeb63cb475e1dd2318": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 65104.10150769554,
-        "skewPct": 53.74357951623574,
-        "skewBase": "USD₮",
-        "internalUsd": 65130.18
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -1090,17 +1082,17 @@
         "skewPct": 53.74544952532445,
         "skewBase": "USD₮",
         "internalUsd": 65033.12
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 65137.93940650375,
+        "skewPct": 53.74544952532445,
+        "skewBase": "USD₮",
+        "internalUsd": 65044.59
       }
     ],
     "0x14e577e42d45fd2200a9b0e31d87fe826467111a": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 29490.31298241621,
-        "skewPct": 50.62820902458325,
-        "skewBase": "USD₮",
-        "internalUsd": 14686.8
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -1156,17 +1148,17 @@
         "skewPct": 48.055695289759875,
         "skewBase": "USD₮",
         "internalUsd": 14593.42
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 29301.75240065775,
+        "skewPct": 47.25878817706109,
+        "skewBase": "USD₮",
+        "internalUsd": 14600.92
       }
     ],
     "0xae073a816117dcd1cc237fe4cb99f89f8f8bff4f": [
-      {
-        "day": "2026-12-05",
-        "source": "poolwide",
-        "tvlUsd": 0.00011289329125488481,
-        "skewPct": 46.00990074566306,
-        "skewBase": "USD₮",
-        "internalUsd": 0
-      },
       {
         "day": "2026-12-06",
         "source": "poolwide",
@@ -1220,6 +1212,14 @@
         "source": "poolwide",
         "tvlUsd": 0.0001128679133436946,
         "skewPct": 46.03018856695909,
+        "skewBase": "USD₮",
+        "internalUsd": 0
+      },
+      {
+        "day": "2026-12-13",
+        "source": "poolwide",
+        "tvlUsd": 0.00011291411482728644,
+        "skewPct": 46.02525991261438,
         "skewBase": "USD₮",
         "internalUsd": 0
       }
