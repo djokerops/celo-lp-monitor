@@ -1,6 +1,6 @@
 # Celo LP Range Monitor
 
-_Last checked: 2026-12-22T11:00:54.528Z_
+_Last checked: 2026-12-23T11:00:43.528Z_
 
 _Daily digest_
 
@@ -8,24 +8,24 @@ _Daily digest_
 
 | Pool | TVL | Internal | Price | Balance split | Range | 24h Δ | Status |
 |------|-----|----------|-------|---------------|-------|-------|--------|
-| USD₮/USDm | $643,837 | $627,423 | $0.9991 | 90.09% USD₮ / 9.91% USDm | in range | -0.0% | OK |
-| CELO/stCELO | $412,749 | $442,540 | $0.04292 | 95.17% CELO / 4.83% stCELO | 2 of 3 out | -1.6% | 🔴 out of range |
-| USD₮/USDC | $201,355 | $130,456 | $0.9991 | 50.75% USD₮ / 49.25% USDC | in range | -0.0% | OK |
-| USD₮/cNGN | $167,555 | $153,499 | $0.9991 | 34.90% USD₮ / 65.10% cNGN | in range | +1.3% | OK |
-| USD₮/USAT | $144,056 | $104,899 | $0.9991 | 70.01% USD₮ / 29.99% USAT | 1 of 2 out | -0.0% | 🔴 out of range |
-| USD₮/WETH | $142,632 | $142,374 | $0.9991 | 22.22% USD₮ / 77.78% WETH | in range | -3.1% | OK |
-| CELO/USD₮ | $139,772 | $122,976 | $0.04536 | 77.74% CELO / 22.26% USD₮ | in range | -4.4% | OK |
-| USD₮/WBTC | $133,427 | $126,739 | $0.9991 | 14.81% USD₮ / 85.19% WBTC | in range | -1.3% | OK |
-| USD₮/GBPm | $105,762 | $104,763 | $0.9991 | 23.26% USD₮ / 76.74% GBPm | in range | -0.0% | OK |
-| USD₮/AUDm | $100,457 | $99,343 | $0.9991 | 88.24% USD₮ / 11.76% AUDm | in range | -0.0% | OK |
-| USD₮/NGNm | $64,754 | $64,889 | $0.9991 | 46.86% USD₮ / 53.14% NGNm | in range | -0.5% | OK |
-| USDm/EURm | $45,332 | $45,088 | $1.0006 | 0.13% USDm / 99.87% EURm | out of range | +0.1% | 🔴 out of range |
-| PHPm/USD₮ | $41,994 | $34,812 | $0.01560 | 52.34% PHPm / 47.66% USD₮ | in range | -0.1% | OK |
-| USD₮/BRLA | $29,483 | $14,686 | $0.9991 | 50.39% USD₮ / 49.61% BRLA | in range | +0.2% | OK |
-| USD₮/wBRL | $27,635 | $25,737 | $0.9991 | 0.06% USD₮ / 99.94% wBRL | in range | -0.0% | OK |
-| KESm/USD₮ | $11,516 | $1,017 | $0.007724 | 95.04% KESm / 4.96% USD₮ | in range | +0.1% | OK |
-| USD₮/CELO (shallow) | $0.7855 | — | $0.04634 | 46.07% CELO / 53.93% USD₮ | — | -0.0% | OK |
-| USD₮/USAT(no liq) | $0.0001 | — | $0.9991 | 46.02% USD₮ / 53.98% USAT | — | -0.0% | OK |
+| USD₮/USDm | $643,813 | $627,210 | $0.9990 | 90.66% USD₮ / 9.34% USDm | in range | +0.0% | OK |
+| CELO/stCELO | $419,070 | $428,216 | $0.04358 | 95.17% CELO / 4.83% stCELO | 2 of 3 out | +0.9% | 🔴 out of range |
+| USD₮/USDC | $201,994 | $130,438 | $0.9990 | 55.13% USD₮ / 44.87% USDC | in range | +0.3% | OK |
+| USD₮/cNGN | $166,997 | $155,397 | $0.9990 | 31.80% USD₮ / 68.20% cNGN | in range | +0.5% | OK |
+| CELO/USD₮ | $146,702 | $119,477 | $0.04834 | 73.61% CELO / 26.39% USD₮ | in range | +4.2% | OK |
+| USD₮/WETH | $145,578 | $139,465 | $0.9990 | 23.81% USD₮ / 76.19% WETH | in range | +1.6% | OK |
+| USD₮/USAT | $144,046 | $104,864 | $0.9990 | 68.22% USD₮ / 31.78% USAT | 1 of 2 out | +0.0% | 🔴 out of range |
+| USD₮/WBTC | $137,442 | $125,474 | $0.9990 | 17.26% USD₮ / 82.74% WBTC | in range | +4.2% | OK |
+| USD₮/GBPm | $105,573 | $104,756 | $0.9990 | 17.66% USD₮ / 82.34% GBPm | in range | -0.2% | OK |
+| USD₮/AUDm | $100,454 | $99,315 | $0.9990 | 88.24% USD₮ / 11.76% AUDm | in range | +0.0% | OK |
+| USD₮/NGNm | $64,659 | $64,633 | $0.9990 | 45.23% USD₮ / 54.77% NGNm | in range | -0.2% | OK |
+| USDm/EURm | $45,510 | $45,145 | $1.0005 | 0.13% USDm / 99.87% EURm | out of range | +0.4% | 🔴 out of range |
+| PHPm/USD₮ | $41,948 | $34,805 | $0.01557 | 52.33% PHPm / 47.67% USD₮ | in range | -0.1% | OK |
+| USD₮/BRLA | $29,482 | $14,739 | $0.9990 | 50.39% USD₮ / 49.61% BRLA | in range | +0.0% | OK |
+| USD₮/wBRL | $27,634 | $25,928 | $0.9990 | 0.06% USD₮ / 99.94% wBRL | in range | +0.0% | OK |
+| KESm/USD₮ | $11,516 | $1,017 | $0.007724 | 94.84% KESm / 5.16% USD₮ | in range | +0.0% | OK |
+| USD₮/CELO (shallow) | $0.7855 | — | $0.04634 | 46.07% CELO / 53.93% USD₮ | — | +0.0% | OK |
+| USD₮/USAT(no liq) | $0.0001 | — | $0.9990 | 46.02% USD₮ / 53.98% USAT | — | +0.0% | OK |
 
 **CELO/stCELO**: 2 of our 3 positions here are out of range(earning no fees) -- pool:
 `0x60Ac25Da2ADA3be14a2a8C04e45b072BEd965966` · out of range: LP - stabila, positionNFT(s) - 198286, 198350
